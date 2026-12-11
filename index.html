@@ -337,7 +337,7 @@ pre { margin:0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace
     const viewport = runningSong.querySelector('.lyricsviewport');
     if (!lastTime) lastTime = time;
     const elapsed = Math.min((time - lastTime) / 1000, 0.1);
-    preciseScrollTop += selectedSpeed(runningSong) * 12 * elapsed;
+    preciseScrollTop += selectedSpeed(runningSong) * 3 * elapsed;
     viewport.scrollTop = preciseScrollTop;
     lastTime = time;
     if (preciseScrollTop + viewport.clientHeight >= viewport.scrollHeight - 2) {
